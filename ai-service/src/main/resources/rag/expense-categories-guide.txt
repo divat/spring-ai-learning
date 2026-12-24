@@ -1,0 +1,27 @@
+Expense Categories Guide
+
+Expense categories help organize transactions into meaningful groups.
+
+Common Expense Categories
+
+Food: Groceries, restaurants, snacks and beverages.
+
+Transportation: Fuel, public transport, taxis and vehicle maintenance.
+
+Healthcare: Medical consultations, medicines and health services.
+
+Shopping: Clothing, electronics and personal purchases.
+
+Utilities: Electricity, water, internet and mobile bills.
+
+Accommodation: Rent, hotel stays and lodging.
+
+Entertainment: Movies, events and recreational activities.
+
+Education: Courses, books and educational expenses.
+
+Other: Expenses that do not fit into the defined categories.
+
+Benefits of Categorization
+
+Categorizing expenses makes it easier to understand spending distribution, compare monthly spending and identify categories where spending is increasing.
